@@ -2168,3 +2168,10 @@
 - [Institute unsure AI-assisted mathematician can claim $1m prize](https://www.bbc.co.uk/news/articles/c6wy0pe2g1jdo?at_medium=RSS&at_campaign=rss)
 - [Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy](https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss)
 - [Could hackers take control of your car?](https://www.bbc.co.uk/news/articles/cm98x37pn9z2o?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-03 15:37:25 UTC
+- [Tech companies issue urgent call for advanced security over AI threat](https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss)
+- [Cyber security and quantum warning - how worried should we be?](https://www.bbc.co.uk/news/articles/c6wy4gxvxnj1o?at_medium=RSS&at_campaign=rss)
+- [What we've learned and what we still don't know as Jensen Huang appears for public hearing](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
+- [Hospitals, schools and power plants to be banned from paying hacker ransoms](https://www.bbc.co.uk/news/articles/c804wv23dk5yo?at_medium=RSS&at_campaign=rss)
+- [Huang's Nvidia comeback sends troubling message to women, tech leaders say](https://www.bbc.co.uk/news/articles/cr62pdz2d67eo?at_medium=RSS&at_campaign=rss)
