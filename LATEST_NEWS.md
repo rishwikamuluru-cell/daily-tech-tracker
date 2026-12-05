@@ -2210,3 +2210,10 @@
 - [Meet the face behind a viral AI chatbot](https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss)
 - [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
 - [Nvidia shares tumble and US markets slide on ongoing AI concerns](https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-05 23:51:02 UTC
+- [OpenAI and Anthropic say their discovery prompted US encryption warning](https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss)
+- [Keep AI under human control or risk extinction, Anthropic investor warns](https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss)
+- [Anthropic investor warns of 'human extinction' threat from AI](https://www.bbc.co.uk/news/videos/cw20x41m4n82o?at_medium=RSS&at_campaign=rss)
+- [Meet the face behind a viral AI chatbot](https://www.bbc.co.uk/news/videos/cm7427nlk0yko?at_medium=RSS&at_campaign=rss)
+- [The biggest revelations of Jensen Huang's week in Washington](https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss)
