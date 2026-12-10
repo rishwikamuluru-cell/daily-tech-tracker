@@ -2280,3 +2280,10 @@
 - [TikTok first company to be fined under Australia's social media ban](https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss)
 - [Hacking suspects face online curbs in UK cyber crime action plan](https://www.bbc.co.uk/news/articles/c962prvj77pmo?at_medium=RSS&at_campaign=rss)
 - ['No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack](https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-10 05:29:14 UTC
+- [Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)
+- [More kids on Instagram and TikTok than before Australia's social media ban, survey shows](https://www.bbc.co.uk/news/articles/c64gn0jqnp09o?at_medium=RSS&at_campaign=rss)
+- [NI numbers and account information stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)
+- [Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)
+- [Megaspeed denies links to man accused of diverting Nvidia chips to China](https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss)
