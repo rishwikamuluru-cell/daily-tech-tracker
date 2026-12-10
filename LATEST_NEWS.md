@@ -2287,3 +2287,10 @@
 - [NI numbers and account information stolen in Hargreaves Lansdown cyber-attack](https://www.bbc.co.uk/news/articles/c6vg2zw3z7wqo?at_medium=RSS&at_campaign=rss)
 - [Businesses told to patch systems over vulnerability in Microsoft software](https://www.bbc.co.uk/news/articles/c6j9mpxz8e7go?at_medium=RSS&at_campaign=rss)
 - [Megaspeed denies links to man accused of diverting Nvidia chips to China](https://www.bbc.co.uk/news/articles/c6jd7pvllve8o?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-10 21:14:47 UTC
+- [ChatGPT spots man is having stroke in chat about tech support](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss)
+- [Hargreaves Lansdown customers struggle to access checking service after cyber-attack](https://www.bbc.co.uk/news/articles/c8lydr5k9wryo?at_medium=RSS&at_campaign=rss)
+- [Data of 1.7 million passengers stolen in Singapore Changi airport hack](https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss)
+- [Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)
+- [Ofcom not 'shying away from fight' with tech firms on under-16s social media ban](https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss)
