@@ -2294,3 +2294,10 @@
 - [Data of 1.7 million passengers stolen in Singapore Changi airport hack](https://www.bbc.co.uk/news/articles/cmde1j27l2r8o?at_medium=RSS&at_campaign=rss)
 - [Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss)
 - [Ofcom not 'shying away from fight' with tech firms on under-16s social media ban](https://www.bbc.co.uk/news/articles/c84gnypv12qxo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-11 11:01:19 UTC
+- [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
+- [Who is Time Person of The Year Dario Amodei?](https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss)
+- [Why packaging is becoming collectable](https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss)
+- [AI firms want Australia to change copyright laws - artists are crying foul](https://www.bbc.co.uk/news/articles/cq9vwjr4mrgko?at_medium=RSS&at_campaign=rss)
+- [ChatGPT spots man is having stroke in chat about tech support](https://www.bbc.co.uk/news/articles/ckpdw3zzvg26o?at_medium=RSS&at_campaign=rss)
