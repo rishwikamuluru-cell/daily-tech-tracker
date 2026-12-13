@@ -2315,3 +2315,10 @@
 - [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
 - [Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems](https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss)
 - [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-13 08:25:46 UTC
+- [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
+- [Jensen Huang was unsure if he had security clearance. How is that possible?](https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss)
+- [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
+- [Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems](https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss)
+- [Acorn Computers co-founder Chris Curry dies aged 80](https://www.bbc.co.uk/news/articles/cw62p1pevy79o?at_medium=RSS&at_campaign=rss)
