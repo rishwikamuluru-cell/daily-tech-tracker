@@ -2329,3 +2329,10 @@
 - [Jensen Huang was unsure if he had security clearance. How is that possible?](https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss)
 - [Harry, Meghan and ex-PMs' passports appear to have been exposed in breach](https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss)
 - [Flaws exposed by an 'ethical hacker' highlight increasingly fragile-looking cyber systems](https://www.bbc.co.uk/news/articles/c6gm3dmwye4yo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-14 13:50:48 UTC
+- [Meta resolves outage after Instagram, Facebook and WhatsApp go down](https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss)
+- [Anthropic boss says 'we don't know how' AI models work](https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss)
+- [Should India's bank customers be worried about their money?](https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss)
+- [Ryanair and Jet2 hit by data breach on 575,000 passengers](https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss)
+- [Jensen Huang was unsure if he had security clearance. How is that possible?](https://www.bbc.co.uk/news/articles/c3qj51gwwv2eo?at_medium=RSS&at_campaign=rss)
