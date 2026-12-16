@@ -2350,3 +2350,10 @@
 - [Tesla's self-driving system approved for whole of EU](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss)
 - [Dangerous AI incident could be weeks away, warns PM](https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss)
 - [Karan Johar on ending 'Koffee', single parenting and AI](https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-16 16:13:37 UTC
+- [US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss)
+- [The key questions US Commerce Secretary Lutnick could face over Nvidia scandal](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss)
+- [Meta launches changes for teens in US following $18bn settlement](https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss)
+- [Australian retail giant Woolworths says hacked websites will be down until next year](https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss)
+- ['Deepfake' among 100 new AI terms developed for BSL users](https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss)
