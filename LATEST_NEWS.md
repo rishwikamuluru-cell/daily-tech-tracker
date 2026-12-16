@@ -2357,3 +2357,10 @@
 - [Meta launches changes for teens in US following $18bn settlement](https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss)
 - [Australian retail giant Woolworths says hacked websites will be down until next year](https://www.bbc.co.uk/news/articles/c804w0xqr0dqo?at_medium=RSS&at_campaign=rss)
 - ['Deepfake' among 100 new AI terms developed for BSL users](https://www.bbc.co.uk/news/articles/c6kg7leedxvlo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-16 23:10:35 UTC
+- [Nvidia boss Huang admitted more sexual encounters with foreigners during closed hearing](https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss)
+- [Google to pay record $1bn over 'pushing' AI tools on children and schools](https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss)
+- [US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss)
+- [The key questions US Commerce Secretary Lutnick could face over Nvidia scandal](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss)
+- [Meta launches changes for teens in US following $18bn settlement](https://www.bbc.co.uk/news/articles/cjzx9lrrnwl1o?at_medium=RSS&at_campaign=rss)
