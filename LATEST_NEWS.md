@@ -2343,3 +2343,10 @@
 - [Will the Nvidia scandal help rival chip makers?](https://www.bbc.co.uk/news/articles/cr8682j969d2o?at_medium=RSS&at_campaign=rss)
 - [UK must build more data centres to support AI, says ex-PM Blair](https://www.bbc.co.uk/news/articles/cjkgk7zqvweqo?at_medium=RSS&at_campaign=rss)
 - [Meta resolves outage after Instagram, Facebook and WhatsApp go down](https://www.bbc.co.uk/news/articles/ckedq7xpxql7o?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-16 05:08:59 UTC
+- [Watch: Trying out South Korea's free official AI chatbot](https://www.bbc.co.uk/news/videos/cwe9klvvydxyo?at_medium=RSS&at_campaign=rss)
+- [Point at which humans can no longer keep pace with AI has begun, Anthropic says](https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss)
+- [Tesla's self-driving system approved for whole of EU](https://www.bbc.co.uk/news/articles/cmd61d5d6dvxo?at_medium=RSS&at_campaign=rss)
+- [Dangerous AI incident could be weeks away, warns PM](https://www.bbc.co.uk/news/articles/cm0ev0nq0e40o?at_medium=RSS&at_campaign=rss)
+- [Karan Johar on ending 'Koffee', single parenting and AI](https://www.bbc.co.uk/news/videos/ckx27ze80x2zo?at_medium=RSS&at_campaign=rss)
