@@ -2371,3 +2371,10 @@
 - [US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss)
 - [Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress](https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss)
 - [Google to pay record $1bn over 'pushing' AI tools on children and schools](https://www.bbc.co.uk/news/articles/cr782p8756ggo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-17 10:18:17 UTC
+- [A company has been hacked and my data has been stolen - what should I do?](https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss)
+- [Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks](https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss)
+- [The key questions US Commerce Secretary Lutnick could face over Nvidia scandal](https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss)
+- [US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI](https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss)
+- [Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress](https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss)
