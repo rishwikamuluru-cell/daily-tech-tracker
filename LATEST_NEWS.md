@@ -2399,3 +2399,10 @@
 - [TikTok fined €1.9bn and told to stop 'addictive features'](https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss)
 - [England's esports team crowned champions of Europe](https://www.bbc.co.uk/news/articles/c65y110zw4xwo?at_medium=RSS&at_campaign=rss)
 - [A company has been hacked and my data has been stolen - what should I do?](https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-18 12:01:31 UTC
+- [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
+- [Anthropic unveils hundreds of potential biological AI discoveries](https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss)
+- [Crypto thefts soar past $9bn to new high, researchers say](https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss)
+- [Amazon versus Walmart – the race for faster delivery](https://www.bbc.co.uk/news/articles/cqd01ryg2jy1o?at_medium=RSS&at_campaign=rss)
+- [Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing](https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss)
