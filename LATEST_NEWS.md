@@ -2469,3 +2469,10 @@
 - [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
 - [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
 - [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-20 08:35:38 UTC
+- [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss)
+- [His stunning exam results sparked suspicions of AI cheating - then he was found dead](https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss)
+- [007 will return - James Bond game sequel revealed to be in the works](https://www.bbc.co.uk/news/articles/cxlyllyzmj93o?at_medium=RSS&at_campaign=rss)
+- [We have never seen this many cyber-attacks. This is why they're happening](https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss)
+- [Meta loses legal challenge against Ofcom's Online Safety Act fines](https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss)
