@@ -2525,3 +2525,10 @@
 - [China vows measures against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
 - [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss)
 - [His stunning exam results sparked suspicions of AI cheating - then he was found dead](https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-22 07:22:34 UTC
+- [US passes bill to ban prediction market bets on death and war](https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss)
+- [OpenAI shuts down AI model after it created virtual world for 'wedding'](https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss)
+- [Microsoft boss calls out 'ever-increasing tax' created by new AI models](https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss)
+- [China vows measures against US laws to restrict AI chip exports](https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss)
+- [I asked an AI bot to make my phone calls. Here's what happened](https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss)
