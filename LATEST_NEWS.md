@@ -2651,3 +2651,10 @@
 - [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss)
 - [Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
 - [Anthropic's internal AI agents could cheat safety controls, report says](https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-26 19:17:08 UTC
+- [German voice actors who fear being dubbed out of existence by AI](https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss)
+- [China warns of global economic chaos over US chip law](https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss)
+- [Sale of Meta smart glasses banned in Netherlands](https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss)
+- [Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare](https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss)
+- [Anthropic's internal AI agents could cheat safety controls, report says](https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss)
