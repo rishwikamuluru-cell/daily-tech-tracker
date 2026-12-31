@@ -2777,3 +2777,10 @@
 - [Snapchat owner agrees to pay up to $500m in US child safety settlement](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss)
 - [Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio](https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss)
 - [Google says cutting-edge AI code stolen in Christmas hack](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)
+
+### Update: 2026-12-31 15:59:41 UTC
+- [Trump signs legislation to ban Chinese cars from US market](https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss)
+- [Woolworths says cyber-attack cost the Australian supermarket giant $647m](https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss)
+- [Snapchat owner agrees to pay up to $500m in US child safety settlement](https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss)
+- [Meta AI boss apologises for using slur and calling humans 'stupid' in leaked audio](https://www.bbc.co.uk/news/articles/c6877pgrel7jo?at_medium=RSS&at_campaign=rss)
+- [Google says cutting-edge AI code stolen in Christmas hack](https://www.bbc.co.uk/news/articles/cw3dd82971jgo?at_medium=RSS&at_campaign=rss)
